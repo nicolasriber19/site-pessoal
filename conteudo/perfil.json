@@ -2,20 +2,20 @@
   "nome": "Nicolas Ribeiro",
   "email": "nicolas.riber@gmail.com",
   "cidade": "Brasília, DF",
-  "atualizadoEm": "2026-11-15",
+  "atualizadoEm": "2026-11-28",
   "site": "https://nicolasriber19.github.io/site-pessoal/",
   "descricao": "Desenvolvedor no WRW, estudante de Ciência da Computação no CEUB e Conselheiro de Inovação da ACDF Jovem. Projetos, estudos e trajetória.",
   "previa": "previa.jpg",
-  "previaAlt": "Nicolas Ribeiro de terno, ao lado do título Estudo computação. Construo os meus apps.",
+  "previaAlt": "Nicolas Ribeiro de terno, ao lado do título Desenvolvo sites e apps, da ideia ao lançamento.",
   "previaLargura": 1200,
   "previaAltura": 627,
   "curriculo": "curriculo-nicolas-ribeiro.pdf",
-  "titulo": ["Estudo computação.", "Construo os meus apps."],
+  "titulo": ["Desenvolvo sites e apps,", "da ideia ao lançamento."],
   "botaoInicio": "Conheça mais",
   "sobreTitulo": "Conselheiro de Inovação da ACDF Jovem.",
   "sobre": [
     "Em 12 de novembro de 2026, tomei posse como Conselheiro de Inovação da ACDF Jovem, da Associação Comercial do Distrito Federal, na gestão 2025/2028.",
-    "Ao mesmo tempo, estudo Ciência da Computação no DF, estou no 2º semestre e construo os meus próprios apps."
+    "Ao mesmo tempo, estudo Ciência da Computação no DF, estou no 2º semestre e desenvolvo sites e apps."
   ],
   "imagens": {
     "inicio": "imagens/nicolas-recorte.webp",

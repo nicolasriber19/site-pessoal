@@ -254,7 +254,7 @@ function projetos(d) {
   return `<section id="projetos" class="ato ato--projetos" data-sc-act="flow" aria-labelledby="projetos-titulo">
   <div class="largura">
     <div class="projetos__cabeca">
-      <h2 id="projetos-titulo" class="titulo-duplo titulo-duplo--secao"><span>Projetos.</span> <span class="tom">O que eu construo.</span></h2>
+      <h2 id="projetos-titulo" class="titulo-duplo titulo-duplo--secao"><span>Projetos.</span> <span class="tom">O que eu desenvolvo.</span></h2>
     </div>
     <ul class="cartoes" data-sc-in data-sc-stagger="70">
       ${[...reais, ...reservados].join('\n      ')}
