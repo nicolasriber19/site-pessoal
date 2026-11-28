@@ -1,17 +1,17 @@
 [
   {
-    "titulo": "WRW, Women Rocking the World",
+    "titulo": "Marquesa Global Match",
     "descricao": "Plataforma de networking em 10 idiomas: a IA cruza o que cada membro oferece com o que procura. Numa equipe de quatro, fiz esse cruzamento e o globo 3D do site.",
     "ficha": [
       "Para cliente",
       "Em andamento"
     ],
     "ano": "2026",
-    "imagem": "imagens/projeto-wrw.webp",
-    "imagemAlt": "Página inicial do WRW num navegador, com o título “Inteligência que conecta negócios que acontecem” ao lado de um globo 3D",
+    "imagem": "imagens/projeto-marquesa.webp",
+    "imagemAlt": "Página inicial da Marquesa Global Match num navegador, com o título “Inteligência que conecta negócios que acontecem” ao lado de um globo 3D",
     "links": [
       {
-        "rotulo": "Abrir o WRW",
+        "rotulo": "Abrir a Marquesa Global Match",
         "url": "https://wrwglobal.org"
       }
     ]
